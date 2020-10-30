@@ -14,3 +14,9 @@ In this project, we create a social application that monitors the eating habits 
 5. We will retrieve the hash data which includes the respective labels of the image from the Datastore.
 6. In the user resulting page with the help of the labels, we provide the Analysis report which displays the amount of junk food consumed by the user in his diet.
 7. The outcome of the application will identify whether the user is having a healthy diet or not based on cloud vision Api Data.
+
+Analysis of the sample pictures:
+
+The percentage of Junk food and fast food proves that a person is having an unhealthy diet.
+
+
