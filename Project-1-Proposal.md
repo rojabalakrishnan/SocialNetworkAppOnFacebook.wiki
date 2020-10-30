@@ -20,3 +20,5 @@ Analysis of the sample pictures:
 The percentage of Junk food and fast food proves that a person is having an unhealthy diet.
 
 
+
+
