@@ -1,5 +1,5 @@
 
-# Healthy Eating Analysis 
+# Healthy Eating Analysis using Google Vision API
 
 ## Summary:
 
