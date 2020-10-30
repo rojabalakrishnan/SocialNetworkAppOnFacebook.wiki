@@ -15,9 +15,14 @@ In this project, we create a social application that monitors the eating habits 
 6. In the user resulting page with the help of the labels, we provide the Analysis report which displays the amount of junk food consumed by the user in his diet.
 7. The outcome of the application will identify whether the user is having a healthy diet or not based on cloud vision Api Data.
 
-Analysis of the sample pictures:
+**Analysis of the sample pictures:**
 
 The percentage of Junk food and fast food proves that a person is having an unhealthy diet.
+
+<img width="859" alt="Image (57)" src="https://user-images.githubusercontent.com/71798208/97659896-5feab580-1a2d-11eb-9181-5bf8b650be5e.png">
+
+
+
 
 
 
