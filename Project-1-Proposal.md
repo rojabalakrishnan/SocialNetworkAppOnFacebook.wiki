@@ -17,9 +17,13 @@ In this project, we create a social application that monitors the eating habits 
 
 **Analysis of the sample pictures:**
 
-The percentage of Junk food and fast food proves that a person is having an unhealthy diet.
+1.The percentage of Junk food and fast food proves that a person is having an unhealthy diet.
 
 <img width="859" alt="Image (57)" src="https://user-images.githubusercontent.com/71798208/97659896-5feab580-1a2d-11eb-9181-5bf8b650be5e.png">
+
+2.The percentage of Natural Food, Salad, Fruits is high hence it proves that a person is having a healthy diet.
+
+<img width="917" alt="Image (58)" src="https://user-images.githubusercontent.com/71798208/97660561-32067080-1a2f-11eb-9536-eedcb1b49024.png">
 
 
 
