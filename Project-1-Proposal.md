@@ -26,6 +26,10 @@ In this project, we create a social application that monitors the eating habits 
 <img width="917" alt="Image (58)" src="https://user-images.githubusercontent.com/71798208/97660561-32067080-1a2f-11eb-9536-eedcb1b49024.png">
 
 
+<img width="917" alt="Image (58)" src="https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/WhatsApp%20Image%202020-11-03%20at%2011.30.28%20AM.jpeg">
+
+
+
 
 
 
