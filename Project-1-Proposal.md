@@ -7,12 +7,13 @@ This Application allows the user to upload the photos for hashtag suggestions by
 ### The workflow of the Project :
 
 1. The user can upload the picture of their own choice by clicking the "Add image" button
-2. Once the user chooses the "Upload and generate hashtag" button, First, it verifies whether the selected photos are already present in the Google datastore, if not, the photo will be sent to Google Cloud vision API.
-3. The API will process the image and generate the labels
-3. The labels which are above 70% for the processed images will be stored in Google DataStore including image URL
-4. We will retrieve the image with the corresponding labels from the Datastore to the application.
-5. The resulting page will display the image with the suggested hashtags with the help of Cloudvision API labels
-6. The Application allows the user to share the picture with hashtags to their both Facebook and Instagram
+2. Once the user chooses the "Upload and generate hashtag" button, First, it verifies whether the selected photos are already present in the Google datastore with the help of Unique key [image_name] in Entity of datastore, if not, the photo will be sent to Google Cloud vision API.
+3. The API will process the image and generate the labels.
+4. The Processed image will be stored as **Blob image** in Entity. Which also includes other fields like Image_Name, Label_data, etc.
+5. The labels which are above 70% for the processed images will be stored as a field of Entity in the datastore.
+6. We will retrieve the image as a Blob with the help of the unique key Image_name from the Datastore to the application.
+7. The resulting page will display the image with the suggested hashtags with the help of Cloudvision API labels
+8. The Application allows the user to share the picture with hashtags to their both Facebook and Instagram
 
 ### Mockup UI:
 ![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/Screen%20Shot%202020-11-04%20at%2010.37.07%20PM%20(1).jpg)
