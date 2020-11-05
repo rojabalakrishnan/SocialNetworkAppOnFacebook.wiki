@@ -15,9 +15,11 @@ This Application allows the user to upload the photos for hashtag suggestions by
 5. The resulting page will display the image with the suggested hashtags with the help of Cloudvision API labels
 6. The Application allows the user to share the picture with hashtags to their both Facebook and Instagram
 
-
-
+### Mockup UI
 ![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/Screen%20Shot%202020-11-04%20at%2010.37.07%20PM%20(1).jpg)
+
+### Cloud vision API Result for the image.
+
 
 
 
