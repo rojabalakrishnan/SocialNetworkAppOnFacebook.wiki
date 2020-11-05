@@ -15,6 +15,7 @@ In this project, We create an application that allows the user to upload the pho
 5. In the user resulting page with the help of the labels, We provide the Hashtag for the pictures
 6. Finally, User can share the picture along with the hashtag across Facebook and Instagram
 
+![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/Screen%20Shot%202020-11-04%20at%2010.37.07%20PM%20(1).jpg)
 
 
 
