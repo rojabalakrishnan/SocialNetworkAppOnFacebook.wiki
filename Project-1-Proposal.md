@@ -1,4 +1,3 @@
-
 # Hashtag Generator
 
 ## Summary:
@@ -19,6 +18,8 @@ This Application allows the user to upload the photos for hashtag suggestions by
 ![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/Screen%20Shot%202020-11-04%20at%2010.37.07%20PM%20(1).jpg)
 
 ### Cloud vision API Result for the image.
+
+![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/Screen%20Shot%202020-11-04%20at%2011.18.59%20PM.png)
 
 
 
