@@ -16,7 +16,7 @@ This Application allows the user to upload the photos for hashtag suggestions by
 8. The Application allows the user to share the picture with hashtags to their both Facebook and Instagram
 
 ### Mockup UI:
-![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/Screen%20Shot%202020-11-04%20at%2010.37.07%20PM%20(1).jpg)
+![](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/blob/main/newlook.jpg)
 
 ### Cloud vision API Result for the image:
 
